@@ -1,0 +1,12 @@
+# Sanal ortam
+venv/
+
+# Gereksiz Python önbellek dosyaları
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpointleri
+.ipynb_checkpoints
+
+# Veri seti
+data/
